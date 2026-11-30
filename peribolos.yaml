@@ -462,6 +462,7 @@ orgs:
           - jctanner
           - Aliciapet11
           - ederign
+          - tpouyer
         repos:
           .fullsend: write
           agent-eval-harness: write
