@@ -352,6 +352,7 @@ orgs:
           - jctanner
           - Aliciapet11
           - ederign
+          - tpouyer
         repos:
           agents: write
           experiments: write
@@ -462,6 +463,7 @@ orgs:
           - jctanner
           - Aliciapet11
           - ederign
+          - tpouyer
         repos:
           .fullsend: write
           agent-eval-harness: write
