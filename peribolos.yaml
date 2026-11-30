@@ -23,7 +23,6 @@ orgs:
       - ifireball
       - maruiz93
       - ralphbean
-      - rh-hemartin
       - waynesun09
 
     members:
@@ -56,6 +55,7 @@ orgs:
       - msu8
       - psturc
       - ravelley
+      - rh-hemartin
       - rnapoles-rh
       - Roming22
       - rsoaresd
@@ -245,7 +245,6 @@ orgs:
           ifireball: admin
           maruiz93: admin
           ralphbean: admin
-          rh-hemartin: admin
           waynesun09: admin
       strat-creator:
         collaborators:
@@ -271,7 +270,6 @@ orgs:
           - ggallen
           - maruiz93
           - ascerra
-          - rh-hemartin
         repos:
           .fullsend: admin
           adoption-analytics: admin
@@ -354,6 +352,7 @@ orgs:
           - Aliciapet11
           - ederign
           - tpouyer
+          - rh-hemartin
         repos:
           agents: write
           experiments: write
@@ -361,8 +360,6 @@ orgs:
       maintainers:
         description: Maintainers of all repositories
         privacy: closed
-        maintainers:
-          - rh-hemartin
         members:
           - dhshah13
           - ifireball
@@ -465,6 +462,7 @@ orgs:
           - Aliciapet11
           - ederign
           - tpouyer
+          - rh-hemartin
         repos:
           .fullsend: write
           agent-eval-harness: write
