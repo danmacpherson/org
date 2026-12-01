@@ -30,6 +30,7 @@ orgs:
       - andrewevansrh
       - arewm
       - AshwinUgale
+      - astefanutti
       - ben-alkov
       - Benkapner
       - ciaramulligan
@@ -330,6 +331,7 @@ orgs:
           - tgeagle081
           - ciaramulligan
           - ianw
+          - astefanutti
         repos:
           agents: triage
           experiments: triage
