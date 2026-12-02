@@ -378,6 +378,7 @@ orgs:
           - ralphbean
           - jwm4
           - jflowers
+          - jctanner
         repos:
           .fullsend: maintain
           adoption-analytics: maintain
